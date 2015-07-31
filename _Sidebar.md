@@ -1,2 +1,2 @@
-> [[Technology|Technology]]
+> [[Technology|Technology]]  
     > [[The Stargate|The Stargate]]
